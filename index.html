@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Book Library</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<h1>Personal Book Library</h1>
+<p>Manage your books, categories and borrowing history</p>
+</header>
+
+<div class="container">
+
+<div class="form-box">
+
+<h2>Add New Book</h2>
+
+<input type="text" id="title" placeholder="Book Title">
+
+<input type="text" id="author" placeholder="Author Name">
+
+<select id="category">
+<option>Fiction</option>
+<option>Science</option>
+<option>Technology</option>
+<option>History</option>
+<option>Biography</option>
+<option>Education</option>
+</select>
+
+<button class="add-btn" onclick="addBook()">
+Add Book
+</button>
+
+</div>
+
+<div class="search-area">
+
+<input
+type="text"
+id="search"
+placeholder="Search by title or author..."
+onkeyup="displayBooks()">
+
+<select id="filterCategory" onchange="displayBooks()">
+<option value="All">All Categories</option>
+<option>Fiction</option>
+<option>Science</option>
+<option>Technology</option>
+<option>History</option>
+<option>Biography</option>
+<option>Education</option>
+</select>
+
+</div>
+
+<div class="book-grid" id="bookGrid"></div>
+
+<div class="history-box">
+
+<h2>Borrowing History</h2>
+
+<div id="historyList"></div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Personal Book Library | HTML5 CSS3 JavaScript Project
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
